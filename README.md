@@ -1,9 +1,30 @@
-<a href="https://www.jeremiahmanalang.dev">
-  <img width="1200" height="630" alt="Jeremiah Manalang, Fullstack Developer. View my portfolio" src="https://github.com/user-attachments/assets/a89f9c97-ad8f-45ea-831e-623652521283" />
-</a>
-
-Hey, I'm Jeremiah. I just build for fun.
-
-[Website](https://www.jeremiahmanalang.dev) · [LinkedIn](https://linkedin.com/in/theJeremiahManalang) · [X](https://x.com/sweremiah) · [Email](mailto:engr.jeremiah.m@gmail.com)
-
-*Do what excites.*
+<pre>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ sweremiah@github ───────────────────────────────────────
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡴⡏⠋⡙⠲⠋⠙⠓⢦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ............................................ macOS
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⢋⠙⠁⠁⠀⡀⠐⠀⠁⡀⢈⠩⢳⡀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Host: ................................... Wilcon Depot
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⠀⢄⢎⢎⢆⡄⠐⠈⠀⢀⠀⢀⠀⣳⡀⠀⠀⠀⠀⠀⠀⠀ │ . Location: ................................. Manila, PH
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⠘⠈⠱⡩⠓⠋⡓⢦⡈⠀⡀⠄⠀⡀⢧⠀⠀⠀⠀⠀⠀⠀ │ . Kernel: ............................ Systems developer
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⢀⠅⣨⠐⡄⡀⡂⢠⠙⠕⠄⠀⠄⠀⡞⠀⠀⠀⠀⠀⠀⠀ │ .
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡏⠌⠜⠟⢎⢙⢎⡧⡿⡽⡕⡆⣄⢔⣤⠇⠀⠀⠀⠀⠀⠀⠀ │ . Languages: ............... PHP, TypeScript, JavaScript
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⠇⠅⠕⢗⢗⢽⢽⢝⣝⢜⢜⢄⣵⠇⠀⠀⠀⠀⠀⠀⠀⠀ │ . Frameworks: ................. Laravel, Vue.js, Next.js
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡨⡈⡘⣔⡔⡜⡕⡯⡪⡎⢮⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Databases: ................. MySQL, Supabase, Firebase
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠯⣜⠸⠱⠓⠕⠱⠩⡚⣼⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Domain: .................. ERP, Solutions, Product Dev
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡞⠐⠀⠡⡨⡪⡪⣪⣺⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . University: ....................... Adamson University
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠧⢁⠈⠄⢪⢸⢜⢎⢾⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ .
+⠀⠀⠀⠀⠀⠀⠀⢀⣠⠤⠞⢏⢇⠅⡂⢅⢅⢕⢹⢜⣕⣟⡿⠒⠦⣄⡀⠀⠀⠀⠀⠀⠀⠀ │ ─ Contact ──────────────────────────────────────────────
+⠀⠀⠀⣠⠤⠖⢋⠉⠄⠐⠀⠠⠑⠣⠷⢬⣮⢮⣪⣗⡷⠟⠁⠀⠄⠁⢉⠓⠦⣄⡀⠀⠀⠀ │ . Website: ........................ <a href="https://www.jeremiahmanalang.dev">jeremiahmanalang.dev</a>
+⢀⡴⠚⠡⠈⢀⠠⠀⠠⠐⠈⠀⢀⠀⠄⠀⢀⠈⢀⠀⠠⠀⠂⠁⢀⠐⠀⢀⠁⢀⠙⢦⡀⠀ │ . LinkedIn: ........................ <a href="https://linkedin.com/in/jeremiahmanalang">in/jeremiahmanalang</a>
+⠉⠐⠈⠀⠠⠀⠀⠄⠠⠀⠐⠈⠀⢀⠠⠈⠀⢀⠠⠀⠂⠀⠂⠠⠀⠠⠐⠀⠀⠄⠀⠁⠳⡄ │ . X: ........................................ <a href="https://x.com/sweremiah">@sweremiah</a>
+⠀⠂⢀⠁⠠⠀⠁⡀⠄⠂⠁⢀⠈⠀⢀⠀⠂⢀⠀⠠⠐⠈⠀⡀⠂⠀⠄⠂⠁⢀⠈⠀⠂⠓ │ . Email: ..................... <a href="mailto:engr.jeremiah.m@gmail.com">engr.jeremiah.m@gmail.com</a>
+⠀⠐⠀⡀⠄⠂⠁⠀⢀⠠⠐⠀⢀⠈⠀⡀⠐⠀⠠⠀⠄⠐⠀⡀⠐⠀⠄⠀⠂⢀⠠⠈⠀⠂ │
+⠀⠂⠁⠀⢀⠠⠐⠈⠀⠀⡀⠐⠀⠀⠂⠀⠐⠈⠀⠠⠀⠂⢀⠠⠐⠀⠐⠈⠀⡀⠀⠄⠂⠀ │
+⠀⠐⠀⠈⠀⢀⠀⠄⠂⠁⠀⠠⠈⢀⠈⠀⠂⢀⠁⠠⠐⠀⡀⢀⠠⠐⠀⠂⠁⠀⠠⠀⠐⠀ │
+</pre>
+ 
+<pre>
+~/projects
+├── <a href="https://www.npmjs.com/package/@jeremiahmanalang/excel-mapping">excel-mapping</a>     npm   Declarative Excel/CSV extraction (TypeScript)
+├── <a href="https://trykoetts.vercel.app">Koetts</a>            Web   Expressive multi-voice manga page narration
+├── <a href="https://try-manna-app.vercel.app">Manna</a>             PWA   Bible reading tracker with offline chapters
+└── Keynergy          HW    Energy-harvesting mechanical keyboard
+</pre>
