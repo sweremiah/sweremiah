@@ -23,7 +23,7 @@
  
 <pre>
 ~/projects
-├── <a href="https://www.npmjs.com/package/@jeremiahmanalang/excel-mapping">excel-mapping</a>     npm   Declarative Excel/CSV extraction (TypeScript)
+├── <a href="https://excelmapping.dev">excel-mapping</a>     npm   Declarative Excel/CSV extraction (TypeScript)
 ├── <a href="https://trykoetts.vercel.app">Koetts</a>            Web   Expressive multi-voice manga page narration
 ├── <a href="https://try-manna-app.vercel.app">Manna</a>             PWA   Bible reading tracker with offline chapters
 └── Keynergy          HW    Energy-harvesting mechanical keyboard
